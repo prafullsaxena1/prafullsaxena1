@@ -20,7 +20,8 @@ Tableau · Excel VBA · SQL · Python · Business Intelligence · Reporting Auto
 
 ## Find me
 
-- Tableau Public: [prafull.saxena1791](https://public.tableau.com/app/profile/prafull.saxena1791/vizzes)
+- Tableau Public: [prafull.saxena1791](https://public.tableau.com/app/profile/prafull.saxena1791/vizzes) · [Data & BI Trends, Daily](https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today)
+- Kaggle: [prafullsdata](https://www.kaggle.com/prafullsdata) · [daily trends dataset](https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily)
 - LinkedIn: [prafull-saxena](https://www.linkedin.com/in/prafull-saxena)
 - Email: prafullsaxena1@gmail.com
 
