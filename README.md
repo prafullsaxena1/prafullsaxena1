@@ -1,10 +1,27 @@
-### Prafull Saxena — Data Visualization & MIS Analyst (Apple Maps, Waymo & Google Maps Ops @ Cognizant)
+# Hi, I'm Prafull Saxena
 
-Turning messy operational data into clear dashboards, reporting workflows, and practical analytics solutions. Grounded in operations across **Apple Maps**, **Waymo**, and **Google Maps** at Cognizant, including work on shrinkage/deficit tracking and predictive workday/manday calculators that reduced senior management review time by **40%**.
+**Data Visualization & MIS Analyst** (Apple Maps, Waymo & Google Maps Ops @ Cognizant), Gurugram, India.
 
-- **Core Focus:** MIS & Operational Reporting, Data Visualization (Tableau), Excel Modeling & VBA Automation, SQL, Python, and AI/analytics workflows.
-- **Starter Portfolio (Coming Soon):**
-  - `operational-deficit-manday-tracker` — Synthetic sample workbook and dashboard logic for capacity and deficit tracking.
-  - `tableau-ops-dashboards` — Public dashboard screenshots, KPI definitions, and layout notes.
-  - `excel-vba-reporting-helpers` — Reusable Excel/VBA reporting templates using sample data.
-- **Contact:** `prafullsaxena1@gmail.com` · [https://www.linkedin.com/in/prafull-saxena](https://www.linkedin.com/in/prafull-saxena)
+I turn operations data into decisions: capacity, shrinkage and revenue dashboards, Excel VBA and Python reporting automation, and practical AI workflows. My dashboards cut senior management review time by 40%.
+
+> Everything public here uses synthetic or public data only. No employer or client data.
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [operational-deficit-manday-tracker](https://github.com/prafullsaxena1/operational-deficit-manday-tracker) | Synthetic capacity dataset and Python KPI scripts: manday deficit, shrinkage, throughput, SLA |
+| [tableau-ops-dashboards](https://github.com/prafullsaxena1/tableau-ops-dashboards) | Tableau dashboard documentation: KPI definitions, calculated fields, layout |
+| [excel-vba-reporting-helpers](https://github.com/prafullsaxena1/excel-vba-reporting-helpers) | Reusable VBA helpers for MIS reports: formatting, KPI columns, PDF export |
+
+## Toolkit
+
+Tableau · Excel VBA · SQL · Python · Business Intelligence · Reporting Automation · KPI Design
+
+## Find me
+
+- Tableau Public: [prafull.saxena1791](https://public.tableau.com/app/profile/prafull.saxena1791/vizzes)
+- LinkedIn: [prafull-saxena](https://www.linkedin.com/in/prafull-saxena)
+- Email: prafullsaxena1@gmail.com
+
+Open to Tableau, BI and MIS projects.
