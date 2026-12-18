@@ -11,6 +11,7 @@ I turn operations data into decisions: capacity, shrinkage and revenue dashboard
 | Project | What it does |
 |---|---|
 | [data-bi-trends-daily](https://github.com/prafullsaxena1/data-bi-trends-daily) | Daily top 10 of what is trending in data, BI and analytics, rebuilt every morning by GitHub Actions; feeds a Kaggle dataset and a Tableau Public viz |
+| [bi-quality-gates](https://github.com/prafullsaxena1/bi-quality-gates) | Data quality gates that decide if a BI report is safe to publish: row counts, duplicates, date gaps, control totals; daily PASS/FAIL status page |
 | [operational-deficit-manday-tracker](https://github.com/prafullsaxena1/operational-deficit-manday-tracker) | Synthetic capacity dataset and Python KPI scripts: manday deficit, shrinkage, throughput, SLA |
 | [tableau-ops-dashboards](https://github.com/prafullsaxena1/tableau-ops-dashboards) | Tableau dashboard documentation: KPI definitions, calculated fields, layout |
 | [excel-vba-reporting-helpers](https://github.com/prafullsaxena1/excel-vba-reporting-helpers) | Reusable VBA helpers for MIS reports: formatting, KPI columns, PDF export |
