@@ -1,30 +1,38 @@
-# Hi, I'm Prafull Saxena
+# Hi, I'm Prafull Saxena 👋
 
-**Data Visualization & MIS Analyst** (Apple Maps, Waymo & Google Maps Ops @ Cognizant), Gurugram, India.
+**Data Visualization & MIS Analyst | Tableau, SQL, Python & Operations BI**  
+Turning fragmented operational telemetry into clear executive dashboards, automated data quality gates, and predictive capacity models (**-40% senior management review time**).
 
-I turn operations data into decisions: capacity, shrinkage and revenue dashboards, Excel VBA and Python reporting automation, and practical AI workflows. My dashboards cut senior management review time by 40%.
+🌐 **Portfolio & Free Tools:** [https://prafullsaxena1.github.io/](https://prafullsaxena1.github.io/)  
+💼 **LinkedIn:** [linkedin.com/in/prafull-saxena](https://www.linkedin.com/in/prafull-saxena/)  
+📊 **Kaggle:** [kaggle.com/prafullsdata](https://www.kaggle.com/prafullsdata)  
+📈 **Tableau Public:** [public.tableau.com/app/profile/prafullsaxena](https://public.tableau.com/app/profile/prafullsaxena)  
+✉️ **Email:** [prafullsaxena1@gmail.com](mailto:prafullsaxena1@gmail.com)
 
-> Everything public here uses synthetic or public data only. No employer or client data.
+---
 
-## Projects
+## 🛠️ Free Problem-Solving Tools (No Signup)
+- **Operational Shrinkage & Manday Deficit Calculator** — Compute effective mandays, variance, and utilization % in seconds at [https://prafullsaxena1.github.io/#tools](https://prafullsaxena1.github.io/#tools)
+- **BI Pre-Publish CSV Quality Gate Checker** — Paste any CSV to check missing cells, duplicate keys, and negative numeric anomalies before publishing a dashboard
 
-| Project | What it does |
-|---|---|
-| [data-bi-trends-daily](https://github.com/prafullsaxena1/data-bi-trends-daily) | Daily top 10 of what is trending in data, BI and analytics, rebuilt every morning by GitHub Actions; feeds a Kaggle dataset and a Tableau Public viz |
-| [bi-quality-gates](https://github.com/prafullsaxena1/bi-quality-gates) | Data quality gates that decide if a BI report is safe to publish: row counts, duplicates, date gaps, control totals; daily PASS/FAIL status page |
-| [operational-deficit-manday-tracker](https://github.com/prafullsaxena1/operational-deficit-manday-tracker) | Synthetic capacity dataset and Python KPI scripts: manday deficit, shrinkage, throughput, SLA |
-| [tableau-ops-dashboards](https://github.com/prafullsaxena1/tableau-ops-dashboards) | Tableau dashboard documentation: KPI definitions, calculated fields, layout |
-| [excel-vba-reporting-helpers](https://github.com/prafullsaxena1/excel-vba-reporting-helpers) | Reusable VBA helpers for MIS reports: formatting, KPI columns, PDF export |
+---
 
-## Toolkit
+## 📂 Featured Open Projects
 
-Tableau · Excel VBA · SQL · Python · Business Intelligence · Reporting Automation · KPI Design
+| Project | Platform | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Streaming Content Ops: QA & Portfolio Mix Tracker** | Kaggle | Tableau, Python, Data Quality | [Project](https://github.com/prafullsaxena1/streaming-ops-qa-dashboard) · [Kaggle Dataset](https://www.kaggle.com/datasets/prafullsdata/streaming-ops-qa-dashboard) |
+| **BI Quality Gates** | GitHub | Python, GitHub Actions, Data Validation | [Project](https://github.com/prafullsaxena1/bi-quality-gates) |
+| **Operational Deficit & Manday Tracker** | GitHub | Capacity Planning, Shrinkage, Python | [Project](https://github.com/prafullsaxena1/operational-deficit-manday-tracker) |
+| **Streaming Content Ops EDA Notebook** | Kaggle | Kaggle, Pandas, EDA | [Project](https://www.kaggle.com/code/prafullsdata/streaming-content-ops-qa-eda) |
 
-## Find me
+---
 
-- Tableau Public: [prafull.saxena1791](https://public.tableau.com/app/profile/prafull.saxena1791/vizzes) · [Data & BI Trends, Daily](https://public.tableau.com/app/profile/prafull.saxena1791/viz/DataBITrendsDaily/Top10today)
-- Kaggle: [prafullsdata](https://www.kaggle.com/prafullsdata) · [daily trends dataset](https://www.kaggle.com/datasets/prafullsdata/data-bi-trends-daily)
-- LinkedIn: [prafull-saxena](https://www.linkedin.com/in/prafull-saxena)
-- Email: prafullsaxena1@gmail.com
+## 🧰 Core Analytics Stack
+- **BI & Visualization:** Tableau Public · Power BI · Looker Studio · Executive MBR/QBR Design
+- **Data Engineering & QA:** SQL · BigQuery · Python · Pandas · Automated Reconciliation Gates · GitHub Actions
+- **Operations Modeling:** Excel VBA · Shrinkage & Manday Deficit Calculators · SLA Variance Tracking
 
-Open to Tableau, BI and MIS projects.
+---
+
+*All public repositories and datasets use 100% synthetic/anonymized data for open analytics learning.*
